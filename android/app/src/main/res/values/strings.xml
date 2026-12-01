@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Medication Tracker</string>
+    <string name="widget_title">Next dose</string>
+    <string name="widget_description">Shows your next scheduled dose and when it is due.</string>
+    <string name="widget_empty_title">No upcoming doses</string>
+    <string name="widget_empty_detail">Open the app to add a medication.</string>
+    <string name="widget_open_app">Open Medication Tracker</string>
+</resources>

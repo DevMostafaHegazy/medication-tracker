@@ -1,0 +1,14 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - "**/*.g.dart"
+    - lib/core/l10n/generated/**
+
+linter:
+  rules:
+    use_null_aware_elements: false
+    avoid_single_cascade_in_expression_statements: false

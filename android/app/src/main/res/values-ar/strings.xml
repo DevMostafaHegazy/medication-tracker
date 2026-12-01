@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">متتبع الأدوية</string>
+    <string name="widget_title">الجرعة القادمة</string>
+    <string name="widget_description">يعرض جرعتك القادمة ووقتها.</string>
+    <string name="widget_empty_title">لا توجد جرعات قادمة</string>
+    <string name="widget_empty_detail">افتح التطبيق لإضافة دواء.</string>
+    <string name="widget_open_app">فتح متتبع الأدوية</string>
+</resources>
