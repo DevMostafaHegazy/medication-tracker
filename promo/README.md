@@ -105,19 +105,14 @@ positions are identical to the English poster; only text direction differs.
 
 ## Build-mode note
 
-Flutter 3.50 can leave a generated Android plugin registrant containing the
-dev-only `integration_test` plugin after a debug screenshot run. If
-`flutter build apk --release` reports
-`package dev.flutter.plugins.integration_test does not exist`, delete the
-generated file and rebuild:
+Flutter 3.50 puts the dev-only `integration_test` plugin into the shared
+Android plugin registrant. `android/app/build.gradle.kts` filters only that
+entry from the release registrant and fails the build if the registrant is
+missing or does not contain the production plugins. Do not delete
+`GeneratedPluginRegistrant.java`.
 
-```bash
-rm -f android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
-flutter build apk --release
-```
-
-The release APK in the project root was built after removing that generated
-file.
+The release APK in the project root is built with that guard enabled and was
+cold-start verified on the emulator.
 
 ## Demo data
 
